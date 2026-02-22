@@ -1,0 +1,88 @@
+# ==========================================
+# NEXUS AI v2.0 - Complete Configuration
+# ==========================================
+
+nexus:
+  version: "2.0.0"
+  name: "NEXUS AI"
+  description: "Self-Learning Knowledge Reasoning Engine"
+
+# Storage
+storage:
+  data_directory: "data/"
+  knowledge_db: "data/knowledge_base/nexus_graph.db"
+  vector_db: "data/knowledge_base/vectors.db"
+  backup_dir: "data/backups/"
+  max_db_size_mb: 5000
+  auto_backup: true
+  backup_interval_hours: 6
+
+# Wikipedia Learning
+wikipedia:
+  enabled: true
+  language: "en"
+  continuous_learning: true
+  articles_per_batch: 5
+  min_article_length: 500
+  max_article_length: 50000
+  fetch_delay_seconds: 2
+  max_retries: 3
+  categories_to_explore:
+    - "Science"
+    - "Technology"
+    - "History"
+    - "Geography"
+    - "Mathematics"
+    - "Philosophy"
+    - "Arts"
+    - "Medicine"
+
+# NLP
+nlp:
+  embedding_dimensions: 128
+  min_confidence: 0.3
+  max_entity_length: 150
+
+# Reasoning
+reasoning:
+  max_chain_depth: 10
+  reasoning_timeout_seconds: 30
+  enable_multi_hop: true
+  max_alternatives: 5
+
+# Breakthrough Features
+breakthrough:
+  enabled: true
+  grounded_generation: true
+  self_awareness: true
+  self_testing: true
+  hypothesis_engine: true
+  confidence_calibration: true
+  multi_hop_reasoning: true
+  self_test_interval_minutes: 60
+  self_test_questions: 30
+  hypothesis_generation_interval_minutes: 120
+
+# Models (all optional)
+models:
+  llm_path: "data/models/"
+  use_transformers: false
+  transformers_model: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  use_sentence_encoder: false
+  sentence_encoder: "all-MiniLM-L6-v2"
+
+# Performance
+performance:
+  max_memory_mb: 1024
+  max_cpu_percent: 80
+  enable_caching: true
+  cache_size: 5000
+  throttle_on_high_load: true
+
+# Web UI
+ui:
+  host: "127.0.0.1"
+  port: 7777
+  debug: false
+  max_history: 100
+  theme: "dark"

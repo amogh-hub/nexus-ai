@@ -1,0 +1,38 @@
+# ==========================================
+# NEXUS AI v2.0 — Dependencies
+# ==========================================
+
+# Web Framework
+flask>=3.0.0
+
+# Wikipedia Access
+wikipedia-api>=0.6.0
+requests>=2.31.0
+
+# NLP
+nltk>=3.8.1
+
+# Numerical
+numpy>=1.24.0
+
+# Configuration
+pyyaml>=6.0.1
+
+# System Monitoring
+psutil>=5.9.6
+
+# Scheduling
+schedule>=1.2.1
+
+# ==========================================
+# LOCAL LLM — TinyLlama (best for offline/low-end)
+# ==========================================
+# Run: pip install llama-cpp-python
+# No GPU, no compiler needed on most systems.
+# After install, run: python nexus_setup.py --download-llm
+llama-cpp-python>=0.2.0
+
+# ==========================================
+# OPTIONAL — Enhanced Embeddings
+# ==========================================
+# sentence-transformers>=2.2.0

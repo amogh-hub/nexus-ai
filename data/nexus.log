@@ -1,0 +1,1072 @@
+2026-02-21 18:14:58 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-21 18:15:05 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.0 MB)
+2026-02-21 18:15:05 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 0 nodes, 0 edges>
+2026-02-21 18:22:56 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-21 18:23:00 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-21 18:23:00 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-21 18:23:00 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data/memory.db
+2026-02-21 18:23:00 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ No GGUF model found in data/models. Run: python nexus_setup.py --download-llm  to download TinyLlama (669MB).
+2026-02-21 18:23:00 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 01:36:37 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 01:36:37 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 01:36:37 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 01:36:37 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.0 MB)
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 0 nodes, 0 edges>
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771704403655
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 01:36:43 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 01:36:44 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 01:36:44 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 01:36:44 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 01:36:44 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 01:36:44 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 01:36:44 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 5307ms (LLM: ✅, Encoder: ❌)
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 6199ms
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 0 concepts, 0 facts>
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 01:36:49 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 01:36:49 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:41:07 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 01:41:07 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 01:41:07 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 01:41:07 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.0 MB)
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 0 nodes, 0 edges>
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771704672711
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 01:41:12 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 2485ms (LLM: ✅, Encoder: ❌)
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 2751ms
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 0 concepts, 0 facts>
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 01:41:15 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+g
+2026-02-22 01:41:58 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 01:41:58 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 01:41:58 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 01:41:58 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.0 MB)
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 0 nodes, 0 edges>
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771704724274
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 01:42:04 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 4754ms (LLM: ✅, Encoder: ❌)
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 5104ms
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 0 concepts, 0 facts>
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 01:42:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 01:42:09 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 01:42:16 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'If Nobody Speaks of Remarkable Things' → 'If Nobody Speaks of Remarkable Things' (score=1.00)
+2026-02-22 01:42:16 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'If Nobody Speaks of Remarkable Things' (2819 chars)
+2026-02-22 01:42:17 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'If Nobody Speaks of Remarkable Things': 32 entities, 15 relations
+2026-02-22 01:42:22 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Eva Nedinkovska' is a disambiguation page — searching for real article on 'Eva Nedinkovska'
+2026-02-22 01:42:26 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Eva Nedinkovska' is 'Eva (name)' (score=0.15) — too low, skipping
+2026-02-22 01:42:32 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Eva Nedinkovska (subject)' is 'Eva (name)' (score=0.10) — too low, skipping
+2026-02-22 01:42:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:42:41 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to eva nedinkovska' is 'Balkan music' (score=0.00) — too low, skipping
+2026-02-22 01:42:46 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Eva Nedinkovskas' is 'Eva Nedinkovska' (score=0.15) — too low, skipping
+2026-02-22 01:42:51 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Eva Nedinkovska (subject)' is 'Eva (name)' (score=0.10) — too low, skipping
+2026-02-22 01:43:08 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Eva Nedinkovska'
+2026-02-22 01:43:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:43:14 │ [32mINFO    [0m │ [1mengine         [0m │ User confirmed learning: 'telephone'
+2026-02-22 01:43:14 │ [32mINFO    [0m │ [1mtrainer        [0m │ [LEARNING] Targeted learning requested: telephone
+2026-02-22 01:43:16 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Historic Centre of Cusco' → 'Historic Centre of Cusco' (score=1.00)
+2026-02-22 01:43:16 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Historic Centre of Cusco' (4327 chars)
+2026-02-22 01:43:16 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Historic Centre of Cusco': 66 entities, 19 relations
+2026-02-22 01:43:17 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Telephone' is a disambiguation page — searching for real article on 'telephone'
+2026-02-22 01:43:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'telephone' is 'Mobile phone' (score=0.00) — too low, skipping
+2026-02-22 01:43:28 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Bjørn Eidsvåg' is a disambiguation page — searching for real article on 'Bjørn Eidsvåg'
+2026-02-22 01:43:31 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Telephone (subject)' is 'Telephone call recording laws' (score=0.15) — too low, skipping
+2026-02-22 01:43:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvåg' is 'Eidsvåg' (score=0.15) — too low, skipping
+2026-02-22 01:43:37 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Telephone overview' is 'History of the telephone' (score=0.15) — too low, skipping
+2026-02-22 01:43:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvåg (subject)' is 'Baneheia murders' (score=0.00) — too low, skipping
+2026-02-22 01:43:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:43:43 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to telephone' is 'Plain old telephone service' (score=0.10) — too low, skipping
+2026-02-22 01:43:45 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvåg overview' is 'Bergen Light Rail' (score=0.00) — too low, skipping
+2026-02-22 01:43:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to bjørn eidsvåg' is 'Spellemann of the Year Award' (score=0.00) — too low, skipping
+2026-02-22 01:43:50 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Telephones' → 'GPO telephones' (score=0.50)
+2026-02-22 01:43:50 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Semantic fallback: 'telephone' → 'Telephones' → 'GPO telephones'
+2026-02-22 01:43:50 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'GPO telephones' (33910 chars)
+2026-02-22 01:43:56 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'GPO telephones': 157 entities, 58 relations
+2026-02-22 01:43:57 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvågs' is 'Bjørn Eidsvåg' (score=0.15) — too low, skipping
+2026-02-22 01:44:05 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvåg (subject)' is 'Baneheia murders' (score=0.00) — too low, skipping
+2026-02-22 01:44:05 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'GPO telephones': 157 entities, 58 relations
+2026-02-22 01:44:05 │ [32mINFO    [0m │ [1mtrainer        [0m │ [LEARNING] Learned about 'GPO telephones': 63 facts in 51665ms
+2026-02-22 01:44:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:44:09 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvåg science' is 'Bjorn' (score=0.00) — too low, skipping
+2026-02-22 01:44:14 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bjørn Eidsvåg technology' is 'Bjorn' (score=0.00) — too low, skipping
+2026-02-22 01:44:16 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Bjørn Eidsvåg'
+2026-02-22 01:44:20 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Autechre' (23628 chars)
+2026-02-22 01:44:25 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Autechre': 228 entities, 61 relations
+2026-02-22 01:44:30 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Suzanne W. Tourtellotte' is a disambiguation page — searching for real article on 'Suzanne W. Tourtellotte'
+2026-02-22 01:44:34 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Suzanne W. Tourtellotte' is 'Tourtellotte' (score=0.10) — too low, skipping
+2026-02-22 01:44:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Suzanne W. Tourtellotte (subject)' is 'Albertus Magnus College' (score=0.00) — too low, skipping
+2026-02-22 01:44:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:44:54 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to suzanne w. tourtellotte' is 'List of deaths from drug overdose and intoxication' (score=0.00) — too low, skipping
+2026-02-22 01:45:01 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Suzanne W. Tourtellottes' is 'Suzanne W. Tourtellotte' (score=0.20) — too low, skipping
+2026-02-22 01:45:08 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Suzanne W. Tourtellotte (subject)' is 'Albertus Magnus College' (score=0.00) — too low, skipping
+2026-02-22 01:45:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:45:16 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Suzanne W. Tourtellotte science' is 'Suzanne W. Tourtellotte' (score=0.22) — too low, skipping
+2026-02-22 01:45:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Suzanne W. Tourtellotte technology' is 'Suzanne W. Tourtellotte' (score=0.22) — too low, skipping
+2026-02-22 01:45:30 │ [31mERROR   [0m │ [1mengine         [0m │ Query error: 'LocalLLM' object has no attribute 'generate_grounded_response'
+2026-02-22 01:45:30 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Suzanne W. Tourtellotte'
+2026-02-22 01:45:37 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Merlin (bird)' → 'Merlin (bird)' (score=1.00)
+2026-02-22 01:45:38 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Merlin (bird)' (24038 chars)
+2026-02-22 01:45:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:45:44 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Merlin (bird)': 261 entities, 95 relations
+2026-02-22 01:45:54 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Pierrot (Aya Kamiki song)' → 'Pierrot (Aya Kamiki song)' (score=1.00)
+2026-02-22 01:45:54 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Pierrot (Aya Kamiki song)' (945 chars)
+2026-02-22 01:45:54 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Pierrot (Aya Kamiki song)': 25 entities, 18 relations
+2026-02-22 01:46:01 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Liechtenstein at the 2002 Winter Olympics' → 'Liechtenstein at the 2002 Winter Olympics' (score=1.00)
+2026-02-22 01:46:01 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Liechtenstein at the 2002 Winter Olympics' (3762 chars)
+2026-02-22 01:46:01 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Liechtenstein at the 2002 Winter Olympics': 30 entities, 4 relations
+2026-02-22 01:46:08 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'American Hi-Fi (album)' is 'American Hi-Fi' (score=0.20) — too low, skipping
+2026-02-22 01:46:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:46:13 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Bibasis' is a disambiguation page — searching for real article on 'Bibasis'
+2026-02-22 01:46:16 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasis' is 'Burara gomata' (score=0.00) — too low, skipping
+2026-02-22 01:46:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasis (subject)' is 'Doric Greek' (score=0.00) — too low, skipping
+2026-02-22 01:46:29 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasis overview' is 'Pyrrhichios' (score=0.00) — too low, skipping
+2026-02-22 01:46:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to bibasis' is 'Kuninda kingdom' (score=0.00) — too low, skipping
+2026-02-22 01:46:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasi' is 'Bibasis' (score=0.00) — too low, skipping
+2026-02-22 01:46:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:46:44 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasis (subject)' is 'Doric Greek' (score=0.00) — too low, skipping
+2026-02-22 01:46:49 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasis science' is 'List of butterflies of China (Hesperiidae)' (score=0.00) — too low, skipping
+2026-02-22 01:46:54 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Bibasis technology' is 'Women in ancient Sparta' (score=0.00) — too low, skipping
+2026-02-22 01:46:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Bibasis'
+2026-02-22 01:47:02 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Emmen Zuid railway station' → 'Emmen Zuid railway station' (score=1.00)
+2026-02-22 01:47:02 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Emmen Zuid railway station' (778 chars)
+2026-02-22 01:47:03 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Emmen Zuid railway station': 17 entities, 14 relations
+2026-02-22 01:47:07 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Giuseppe Lucchese' is a disambiguation page — searching for real article on 'Giuseppe Lucchese'
+2026-02-22 01:47:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:47:11 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Lucchese' is 'Giuseppe Greco' (score=0.15) — too low, skipping
+2026-02-22 01:47:16 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Lucchese (subject)' is 'The Commission (American Mafia)' (score=0.00) — too low, skipping
+2026-02-22 01:47:22 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Lucchese overview' is 'Gambino crime family' (score=0.00) — too low, skipping
+2026-02-22 01:47:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to giuseppe lucchese' is 'Carlo Alberto dalla Chiesa' (score=0.00) — too low, skipping
+2026-02-22 01:47:32 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Luccheses' is 'Giuseppe Lucchese' (score=0.15) — too low, skipping
+2026-02-22 01:47:38 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Lucchese (subject)' is 'The Commission (American Mafia)' (score=0.00) — too low, skipping
+2026-02-22 01:47:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:47:43 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Lucchese science' is 'List of past Lucchese crime family mobsters' (score=0.10) — too low, skipping
+2026-02-22 01:47:48 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Giuseppe Lucchese technology' is '2025–26 Serie C' (score=0.00) — too low, skipping
+2026-02-22 01:47:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Giuseppe Lucchese'
+2026-02-22 01:47:53 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Iraqis' is a disambiguation page — searching for real article on 'Iraqis'
+2026-02-22 01:47:57 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Iraqis' → 'British Iraqis' (score=0.50)
+2026-02-22 01:47:57 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'British Iraqis' (4380 chars)
+2026-02-22 01:47:58 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'British Iraqis': 117 entities, 20 relations
+2026-02-22 01:48:03 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Vic Carapazza' is a disambiguation page — searching for real article on 'Vic Carapazza'
+2026-02-22 01:48:06 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Vic Carapazza' is 'Robinson Canó' (score=0.00) — too low, skipping
+2026-02-22 01:48:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:48:11 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Vic Carapazza (subject)' is 'Port Jefferson, New York' (score=0.00) — too low, skipping
+2026-02-22 01:48:17 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Vic Carapazza overview' is '2025 American League Wild Card Series' (score=0.00) — too low, skipping
+2026-02-22 01:48:29 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Vic Carapazzas' is 'Vic Carapazza' (score=0.15) — too low, skipping
+2026-02-22 01:48:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Vic Carapazza (subject)' is 'Port Jefferson, New York' (score=0.00) — too low, skipping
+2026-02-22 01:48:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:48:42 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Vic Carapazza technology' is 'Umpire (baseball)' (score=0.00) — too low, skipping
+2026-02-22 01:48:44 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Vic Carapazza'
+2026-02-22 01:48:47 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Randy Schekman' is a disambiguation page — searching for real article on 'Randy Schekman'
+2026-02-22 01:48:52 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekman' is 'David Baker (biochemist)' (score=0.00) — too low, skipping
+2026-02-22 01:48:58 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekman (subject)' is 'Proceedings of the National Academy of Sciences of the United States of America' (score=0.00) — too low, skipping
+2026-02-22 01:49:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekman overview' is 'ELife' (score=0.00) — too low, skipping
+2026-02-22 01:49:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to randy schekman' is 'David Baker (biochemist)' (score=0.00) — too low, skipping
+2026-02-22 01:49:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:49:12 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekmans' is 'Randy Schekman' (score=0.15) — too low, skipping
+2026-02-22 01:49:17 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekman (subject)' is 'Proceedings of the National Academy of Sciences of the United States of America' (score=0.00) — too low, skipping
+2026-02-22 01:49:21 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekman science' is 'Randy Schekman' (score=0.20) — too low, skipping
+2026-02-22 01:49:26 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Randy Schekman technology' is 'List of Clarivate Citation laureates in Physiology or Medicine' (score=0.00) — too low, skipping
+2026-02-22 01:49:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Randy Schekman'
+2026-02-22 01:49:30 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Nekropsi' is a disambiguation page — searching for real article on 'Nekropsi'
+2026-02-22 01:49:34 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nekropsi' is 'Common pheasant' (score=0.00) — too low, skipping
+2026-02-22 01:49:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:49:47 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to nekropsi' is 'Common pheasant' (score=0.00) — too low, skipping
+2026-02-22 01:49:51 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nekropsis' is 'Nekropsi' (score=0.00) — too low, skipping
+2026-02-22 01:50:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nekropsi science' is 'Common pheasant' (score=0.00) — too low, skipping
+2026-02-22 01:50:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nekropsi technology' is 'Cevdet Erek' (score=0.00) — too low, skipping
+2026-02-22 01:50:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:50:10 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Nekropsi'
+2026-02-22 01:50:16 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Leno weave' → 'Leno weave' (score=1.00)
+2026-02-22 01:50:16 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Leno weave' (2647 chars)
+2026-02-22 01:50:17 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Leno weave': 23 entities, 15 relations
+2026-02-22 01:50:24 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'From Here to Eternity (novel)' → 'From Here to Eternity (novel)' (score=1.00)
+2026-02-22 01:50:24 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'From Here to Eternity (novel)' (15375 chars)
+2026-02-22 01:50:27 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'From Here to Eternity (novel)': 164 entities, 35 relations
+2026-02-22 01:50:35 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Chalcorana chalconota' is 'Chalcorana rufipes' (score=0.15) — too low, skipping
+2026-02-22 01:50:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:50:40 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'James G. Fair' is a disambiguation page — searching for real article on 'James G. Fair'
+2026-02-22 01:50:44 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fair' is 'James Fair' (score=0.20) — too low, skipping
+2026-02-22 01:50:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fair (subject)' is 'James G. Blaine' (score=0.15) — too low, skipping
+2026-02-22 01:50:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fair overview' is '1939 New York World's Fair' (score=0.07) — too low, skipping
+2026-02-22 01:51:00 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to james g. fair' is 'J. G. Ballard' (score=0.06) — too low, skipping
+2026-02-22 01:51:05 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fairs' is 'James G. Fair' (score=0.20) — too low, skipping
+2026-02-22 01:51:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:51:11 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fair (subject)' is 'James G. Blaine' (score=0.15) — too low, skipping
+2026-02-22 01:51:16 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fair science' is 'Google Science Fair' (score=0.15) — too low, skipping
+2026-02-22 01:51:21 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'James G. Fair technology' is 'James G. Neal' (score=0.15) — too low, skipping
+2026-02-22 01:51:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'James G. Fair'
+2026-02-22 01:51:25 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Lighthouse Reef' is a disambiguation page — searching for real article on 'Lighthouse Reef'
+2026-02-22 01:51:29 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reef' is 'Carysfort Reef Light' (score=0.15) — too low, skipping
+2026-02-22 01:51:34 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reef (subject)' is 'Screw-pile lighthouse' (score=0.10) — too low, skipping
+2026-02-22 01:51:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:51:42 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reef overview' is 'Lighthouse' (score=0.10) — too low, skipping
+2026-02-22 01:51:48 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to lighthouse reef' is 'Lighthouse' (score=0.07) — too low, skipping
+2026-02-22 01:51:54 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reefs' is 'Lighthouse Reef' (score=0.15) — too low, skipping
+2026-02-22 01:52:04 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reef (subject)' is 'Screw-pile lighthouse' (score=0.10) — too low, skipping
+2026-02-22 01:52:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:52:19 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reef science' is 'Great Basses Reef Lighthouse' (score=0.20) — too low, skipping
+2026-02-22 01:52:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lighthouse Reef technology' is 'Lighthouse' (score=0.10) — too low, skipping
+2026-02-22 01:52:30 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Lighthouse Reef'
+2026-02-22 01:52:35 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: '1,4-Dihydropyridine' (1266 chars)
+2026-02-22 01:52:36 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from '1,4-Dihydropyridine': 10 entities, 9 relations
+2026-02-22 01:52:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:52:45 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Windy City Rollers' is a disambiguation page — searching for real article on 'Windy City Rollers'
+2026-02-22 01:52:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Rollers' is 'Windy City Bulls' (score=0.20) — too low, skipping
+2026-02-22 01:52:56 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Rollers (subject)' is 'Roller derby' (score=0.00) — too low, skipping
+2026-02-22 01:53:02 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Rollers overview' is 'Oly Rollers' (score=0.07) — too low, skipping
+2026-02-22 01:53:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to windy city rollers' is 'Toronto Roller Derby' (score=0.00) — too low, skipping
+2026-02-22 01:53:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:53:13 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Roller' is 'Windy City Rollers' (score=0.20) — too low, skipping
+2026-02-22 01:53:20 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Rollers (subject)' is 'Candlestick Park' (score=0.00) — too low, skipping
+2026-02-22 01:53:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Rollers science' is 'USA Roller Derby' (score=0.00) — too low, skipping
+2026-02-22 01:53:32 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Windy City Rollers technology' is 'Northern Illinois Huskies' (score=0.00) — too low, skipping
+2026-02-22 01:53:34 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Windy City Rollers'
+2026-02-22 01:53:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Ken Campbell (American football)' is 'Steve Campbell (American football)' (score=0.22) — too low, skipping
+2026-02-22 01:53:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:53:46 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Hripsime Simonyan' is a disambiguation page — searching for real article on 'Hripsime Simonyan'
+2026-02-22 01:53:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyan' is 'List of statues in Yerevan' (score=0.00) — too low, skipping
+2026-02-22 01:53:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyan (subject)' is '2023 Azerbaijani offensive in Nagorno-Karabakh' (score=0.00) — too low, skipping
+2026-02-22 01:54:01 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyan overview' is '8th National Assembly of Armenia' (score=0.00) — too low, skipping
+2026-02-22 01:54:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to hripsime simonyan' is 'List of Armenian Olympic medalists' (score=0.00) — too low, skipping
+2026-02-22 01:54:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:54:12 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyans' is 'Hripsime Simonyan' (score=0.15) — too low, skipping
+2026-02-22 01:54:19 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyan (subject)' is '2023 Azerbaijani offensive in Nagorno-Karabakh' (score=0.00) — too low, skipping
+2026-02-22 01:54:25 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyan science' is 'State Academy of Fine Arts of Armenia' (score=0.00) — too low, skipping
+2026-02-22 01:54:30 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Hripsime Simonyan technology' is 'Yerevan' (score=0.00) — too low, skipping
+2026-02-22 01:54:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Hripsime Simonyan'
+2026-02-22 01:54:37 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Wangi Falls' (1243 chars)
+2026-02-22 01:54:37 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Wangi Falls': 25 entities, 18 relations
+2026-02-22 01:54:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:54:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Cockburn Harbour' is a disambiguation page — searching for real article on 'Cockburn Harbour'
+2026-02-22 01:54:48 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbour' is 'Fremantle Harbour' (score=0.15) — too low, skipping
+2026-02-22 01:54:53 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbour (subject)' is 'City of Kwinana' (score=0.00) — too low, skipping
+2026-02-22 01:54:58 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbour overview' is 'Fremantle Outer Harbour' (score=0.10) — too low, skipping
+2026-02-22 01:55:04 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to cockburn harbour' is 'San Salvador Island' (score=0.00) — too low, skipping
+2026-02-22 01:55:09 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbours' is 'Cockburn Harbour' (score=0.15) — too low, skipping
+2026-02-22 01:55:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:55:13 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbour (subject)' is 'City of Kwinana' (score=0.00) — too low, skipping
+2026-02-22 01:55:19 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbour science' is 'Cockburn Island (Antarctica)' (score=0.10) — too low, skipping
+2026-02-22 01:55:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Cockburn Harbour technology' is 'Sir George Cockburn, 10th Baronet' (score=0.00) — too low, skipping
+2026-02-22 01:55:25 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Cockburn Harbour'
+2026-02-22 01:55:27 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'MareNostrum' is a disambiguation page — searching for real article on 'MareNostrum'
+2026-02-22 01:55:31 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'MareNostrum' is 'Mare Nostrum' (score=0.00) — too low, skipping
+2026-02-22 01:55:33 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Exact-phrase resolver: 'MareNostrum' → 'Marenostrum Music Festival' (score=0.80)
+2026-02-22 01:55:33 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Marenostrum Music Festival' (478 chars)
+2026-02-22 01:55:33 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Marenostrum Music Festival': 17 entities, 9 relations
+2026-02-22 01:55:40 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Mountain Conservation Trust of Georgia' is 'List of environmental and conservation organizations in the United States' (score=0.12) — too low, skipping
+2026-02-22 01:55:45 │ [32mINFO    [0m │ [1mwikipedia      [0m │ '3-Headed Shark Attack' is a disambiguation page — searching for real article on '3-Headed Shark Attack'
+2026-02-22 01:55:48 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attack' is '2-Headed Shark Attack' (score=0.20) — too low, skipping
+2026-02-22 01:55:53 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attack (subject)' is 'Shark attack prevention' (score=0.15) — too low, skipping
+2026-02-22 01:55:58 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attack overview' is 'Shark attack prevention' (score=0.15) — too low, skipping
+2026-02-22 01:56:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to 3-headed shark attack' is 'Mako Shark (concept car)' (score=0.06) — too low, skipping
+2026-02-22 01:56:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attacks' is '3-Headed Shark Attack' (score=0.20) — too low, skipping
+2026-02-22 01:56:12 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attack (subject)' is 'Shark attack prevention' (score=0.15) — too low, skipping
+2026-02-22 01:56:17 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attack science' is '3-Headed Shark Attack' (score=0.22) — too low, skipping
+2026-02-22 01:56:22 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for '3-Headed Shark Attack technology' is 'Shark attack prevention' (score=0.15) — too low, skipping
+2026-02-22 01:56:24 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for '3-Headed Shark Attack'
+2026-02-22 01:56:28 │ [32mINFO    [0m │ [1membeddings     [0m │ [LEARNING] Refined 1900 word embeddings
+2026-02-22 01:56:29 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Shafeeqa Abdul Latheef' is a disambiguation page — searching for real article on 'Shafeeqa Abdul Latheef'
+2026-02-22 01:56:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Shafeeqa Abdul Latheef' is 'Abdul Hannan Moosa Didi' (score=0.10) — too low, skipping
+2026-02-22 01:56:57 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Shafeeqa Abdul Latheefs' is 'Shafeeqa Abdul Latheef' (score=0.20) — too low, skipping
+2026-02-22 01:57:08 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:57:18 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Shafeeqa Abdul Latheef'
+2026-02-22 01:57:21 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Diefmatten' is a disambiguation page — searching for real article on 'Diefmatten'
+2026-02-22 01:57:29 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diefmatten' is 'Eguisheim' (score=0.00) — too low, skipping
+2026-02-22 01:57:36 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diefmatten (subject)' is 'Ensisheim' (score=0.00) — too low, skipping
+2026-02-22 01:57:38 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:57:49 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to diefmatten' is 'Lièpvre' (score=0.00) — too low, skipping
+2026-02-22 01:58:00 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diefmattens' is 'Diefmatten' (score=0.00) — too low, skipping
+2026-02-22 01:58:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diefmatten (subject)' is 'Ensisheim' (score=0.00) — too low, skipping
+2026-02-22 01:58:08 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:58:15 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diefmatten science' is 'Colmar' (score=0.00) — too low, skipping
+2026-02-22 01:58:21 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diefmatten technology' is 'Colmar' (score=0.00) — too low, skipping
+2026-02-22 01:58:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Diefmatten'
+2026-02-22 01:58:28 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Canton of Murat' is 'Canton of Montmarault' (score=0.20) — too low, skipping
+2026-02-22 01:58:36 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Night Zero' (5193 chars)
+2026-02-22 01:58:36 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Night Zero': 51 entities, 15 relations
+2026-02-22 01:58:38 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:58:43 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Sick of It (TV series)' is 'Sick Note (TV series)' (score=0.18) — too low, skipping
+2026-02-22 01:58:48 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Reckingen-Gluringen' is a disambiguation page — searching for real article on 'Reckingen-Gluringen'
+2026-02-22 01:58:51 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Reckingen-Gluringen' is 'Goms, Valais' (score=0.00) — too low, skipping
+2026-02-22 01:59:08 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:59:09 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Reckingen-Gluringens' is 'Reckingen-Gluringen' (score=0.00) — too low, skipping
+2026-02-22 01:59:24 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Reckingen-Gluringen'
+2026-02-22 01:59:27 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Quedius' is a disambiguation page — searching for real article on 'Quedius'
+2026-02-22 01:59:31 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Quedius' → 'Quedius viator' (score=0.80)
+2026-02-22 01:59:31 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Quedius viator' (721 chars)
+2026-02-22 01:59:31 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Quedius viator': 11 entities, 12 relations
+2026-02-22 01:59:38 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: '57th National Film Awards' → '57th National Film Awards' (score=1.00)
+2026-02-22 01:59:38 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: '57th National Film Awards' (6376 chars)
+2026-02-22 01:59:38 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 01:59:41 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from '57th National Film Awards': 109 entities, 13 relations
+2026-02-22 01:59:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Metzneria aprilella' is 'Metzneria' (score=0.15) — too low, skipping
+2026-02-22 01:59:59 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Lars Bak' is a disambiguation page — searching for real article on 'Lars Bak'
+2026-02-22 02:00:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:00:12 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Lars Bak' → 'Lars Bak (computer programmer)' (score=0.90)
+2026-02-22 02:00:12 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Lars Bak (computer programmer)' (2407 chars)
+2026-02-22 02:00:15 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Lars Bak (computer programmer)': 40 entities, 12 relations
+2026-02-22 02:00:21 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Morley Safer' is a disambiguation page — searching for real article on 'Morley Safer'
+2026-02-22 02:00:25 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safer' is 'Morley (name)' (score=0.15) — too low, skipping
+2026-02-22 02:00:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safer (subject)' is 'Morley Safer' (score=0.20) — too low, skipping
+2026-02-22 02:00:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safer overview' is 'Morley R.F.C.' (score=0.10) — too low, skipping
+2026-02-22 02:00:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:00:44 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to morley safer' is 'Friedrich Gutmann' (score=0.00) — too low, skipping
+2026-02-22 02:00:49 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safers' is 'Morley Safer' (score=0.15) — too low, skipping
+2026-02-22 02:00:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safer (subject)' is 'Morley Safer' (score=0.20) — too low, skipping
+2026-02-22 02:01:01 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safer science' is 'Morley Safer' (score=0.20) — too low, skipping
+2026-02-22 02:01:06 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Morley Safer technology' is 'Ethics of technology' (score=0.10) — too low, skipping
+2026-02-22 02:01:08 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Morley Safer'
+2026-02-22 02:01:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:01:13 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Frederik de Groot' is 'De Groot' (score=0.20) — too low, skipping
+2026-02-22 02:01:17 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Beatties' is a disambiguation page — searching for real article on 'Beatties'
+2026-02-22 02:01:20 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Beatties' → 'Beatties of London' (score=0.80)
+2026-02-22 02:01:20 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Beatties of London' (2433 chars)
+2026-02-22 02:01:20 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Beatties of London': 40 entities, 13 relations
+2026-02-22 02:01:26 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Vexillology' (2938 chars)
+2026-02-22 02:01:26 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Vexillology': 52 entities, 19 relations
+2026-02-22 02:01:32 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Nikolai Bartossik' is a disambiguation page — searching for real article on 'Nikolai Bartossik'
+2026-02-22 02:01:35 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Bartossik' is 'List of Ukrainian painters' (score=0.00) — too low, skipping
+2026-02-22 02:01:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:01:41 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Bartossik (subject)' is 'Nikolai Bartossik' (score=0.20) — too low, skipping
+2026-02-22 02:01:59 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Bartossiks' is 'Nikolai Bartossik' (score=0.15) — too low, skipping
+2026-02-22 02:02:06 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Bartossik (subject)' is 'Nikolai Bartossik' (score=0.20) — too low, skipping
+2026-02-22 02:02:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:02:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Nikolai Bartossik'
+2026-02-22 02:02:30 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Karlsbad (Baden)' is a disambiguation page — searching for real article on 'Karlsbad (Baden)'
+2026-02-22 02:02:34 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden)' is 'Karlsbad' (score=0.15) — too low, skipping
+2026-02-22 02:02:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:02:41 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden) (subject)' is 'Charles III William' (score=0.00) — too low, skipping
+2026-02-22 02:02:46 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden) overview' is 'German revolution of 1918–1919' (score=0.00) — too low, skipping
+2026-02-22 02:02:51 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to karlsbad (baden)' is 'Charles III William' (score=0.00) — too low, skipping
+2026-02-22 02:02:56 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden)s' is 'Karlsbad (Baden)' (score=0.15) — too low, skipping
+2026-02-22 02:03:01 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden) (subject)' is 'Charles III William' (score=0.00) — too low, skipping
+2026-02-22 02:03:07 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden) science' is 'Spa' (score=0.00) — too low, skipping
+2026-02-22 02:03:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:03:13 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Karlsbad (Baden) technology' is 'Harman Becker Automotive Systems' (score=0.00) — too low, skipping
+2026-02-22 02:03:15 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Karlsbad (Baden)'
+2026-02-22 02:03:18 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Winfried Bönig' is a disambiguation page — searching for real article on 'Winfried Bönig'
+2026-02-22 02:03:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Winfried Bönig' is 'Bönig' (score=0.15) — too low, skipping
+2026-02-22 02:03:30 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Winfried Bönig (subject)' is 'Cologne Cathedral' (score=0.00) — too low, skipping
+2026-02-22 02:03:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:03:40 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to winfried bönig' is 'Franz Lehrndorfer' (score=0.00) — too low, skipping
+2026-02-22 02:03:45 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Winfried Bönigs' is 'Winfried Bönig' (score=0.15) — too low, skipping
+2026-02-22 02:03:52 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Winfried Bönig (subject)' is 'Cologne Cathedral' (score=0.00) — too low, skipping
+2026-02-22 02:03:58 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Winfried Bönig science' is 'University of Music and Theatre Munich' (score=0.00) — too low, skipping
+2026-02-22 02:04:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Winfried Bönig technology' is 'University of Music and Theatre Munich' (score=0.00) — too low, skipping
+2026-02-22 02:04:05 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Winfried Bönig'
+2026-02-22 02:04:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:04:09 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Pseudochromis aurulentus' → 'Pseudochromis aurulentus' (score=1.00)
+2026-02-22 02:04:09 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Pseudochromis aurulentus' (266 chars)
+2026-02-22 02:04:10 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Pseudochromis aurulentus': 5 entities, 10 relations
+2026-02-22 02:04:14 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Robert De Veen' is a disambiguation page — searching for real article on 'Robert De Veen'
+2026-02-22 02:04:17 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veen' is 'Belgium national football team' (score=0.00) — too low, skipping
+2026-02-22 02:04:23 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veen (subject)' is 'Charles de Gaulle' (score=0.07) — too low, skipping
+2026-02-22 02:04:28 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veen overview' is '2026 PDC World Masters' (score=0.00) — too low, skipping
+2026-02-22 02:04:33 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to robert de veen' is 'Charles de Gaulle' (score=0.06) — too low, skipping
+2026-02-22 02:04:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veens' is 'Robert De Veen' (score=0.20) — too low, skipping
+2026-02-22 02:04:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:04:44 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veen (subject)' is 'Charles de Gaulle' (score=0.07) — too low, skipping
+2026-02-22 02:04:49 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veen science' is 'Charles de Gaulle' (score=0.07) — too low, skipping
+2026-02-22 02:04:53 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Robert De Veen technology' is 'Charles de Gaulle' (score=0.07) — too low, skipping
+2026-02-22 02:04:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Robert De Veen'
+2026-02-22 02:04:58 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Delaware State Guard' (8173 chars)
+2026-02-22 02:05:00 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Delaware State Guard': 94 entities, 12 relations
+2026-02-22 02:05:07 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: '1934–35 Western Kentucky State Teachers Hilltoppers basketball team' → '1934–35 Western Kentucky State Teachers Hilltoppers basketball team' (score=1.00)
+2026-02-22 02:05:07 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: '1934–35 Western Kentucky State Teachers Hilltoppers basketball team' (649 chars)
+2026-02-22 02:05:08 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from '1934–35 Western Kentucky State Teachers Hilltoppers basketball team': 16 entities, 8 relations
+2026-02-22 02:05:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:05:15 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Lucca (dog)' → 'Lucca (dog)' (score=1.00)
+2026-02-22 02:05:15 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Lucca (dog)' (3961 chars)
+2026-02-22 02:05:15 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Lucca (dog)': 71 entities, 21 relations
+2026-02-22 02:05:20 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Max Haushofer' is a disambiguation page — searching for real article on 'Max Haushofer'
+2026-02-22 02:05:25 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofer' is 'Haushofer' (score=0.15) — too low, skipping
+2026-02-22 02:05:31 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofer (subject)' is 'Karl Haushofer' (score=0.10) — too low, skipping
+2026-02-22 02:05:37 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofer overview' is 'Megavitamin-B6 syndrome' (score=0.00) — too low, skipping
+2026-02-22 02:05:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:05:42 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to max haushofer' is 'Karl Haushofer' (score=0.07) — too low, skipping
+2026-02-22 02:05:47 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofers' is 'Max Haushofer' (score=0.15) — too low, skipping
+2026-02-22 02:05:52 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofer (subject)' is 'Karl Haushofer' (score=0.10) — too low, skipping
+2026-02-22 02:05:57 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofer science' is 'Marlen Haushofer' (score=0.10) — too low, skipping
+2026-02-22 02:06:02 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Max Haushofer technology' is 'The Holocaust' (score=0.00) — too low, skipping
+2026-02-22 02:06:04 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Max Haushofer'
+2026-02-22 02:06:08 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Spoopy' (6418 chars)
+2026-02-22 02:06:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:06:10 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Spoopy': 84 entities, 29 relations
+2026-02-22 02:06:15 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Philoxenus Anicetus' is a disambiguation page — searching for real article on 'Philoxenus Anicetus'
+2026-02-22 02:06:19 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetus' is 'Philoxenus' (score=0.15) — too low, skipping
+2026-02-22 02:06:24 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetus (subject)' is 'History of the Indo-Greek Kingdom' (score=0.00) — too low, skipping
+2026-02-22 02:06:29 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetus overview' is 'History of the Indo-Greek Kingdom' (score=0.00) — too low, skipping
+2026-02-22 02:06:35 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to philoxenus anicetus' is 'Sources of Indo-Greek history' (score=0.00) — too low, skipping
+2026-02-22 02:06:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:06:40 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetu' is 'Philoxenus Anicetus' (score=0.15) — too low, skipping
+2026-02-22 02:06:45 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetus (subject)' is 'History of the Indo-Greek Kingdom' (score=0.00) — too low, skipping
+2026-02-22 02:06:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetus science' is 'Greco-Bactrian Kingdom' (score=0.00) — too low, skipping
+2026-02-22 02:06:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Philoxenus Anicetus technology' is 'Demetrius I of Bactria' (score=0.00) — too low, skipping
+2026-02-22 02:06:56 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Philoxenus Anicetus'
+2026-02-22 02:06:59 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Edith Ogden Heidel' is a disambiguation page — searching for real article on 'Edith Ogden Heidel'
+2026-02-22 02:07:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Edith Ogden Heidel' is 'Heidel' (score=0.10) — too low, skipping
+2026-02-22 02:07:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:07:25 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Edith Ogden Heidels' is 'Edith Ogden Heidel' (score=0.20) — too low, skipping
+2026-02-22 02:07:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:07:51 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Edith Ogden Heidel'
+2026-02-22 02:07:58 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Lonnie Shelton' is a disambiguation page — searching for real article on 'Lonnie Shelton'
+2026-02-22 02:08:05 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Shelton' is 'Lonnie' (score=0.15) — too low, skipping
+2026-02-22 02:08:09 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:08:15 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Shelton (subject)' is 'L. J. Shelton' (score=0.10) — too low, skipping
+2026-02-22 02:08:22 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Shelton overview' is '1976 NBA draft' (score=0.00) — too low, skipping
+2026-02-22 02:08:28 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to lonnie shelton' is 'Bob Dylan' (score=0.00) — too low, skipping
+2026-02-22 02:08:36 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Sheltons' is 'Lonnie Shelton' (score=0.15) — too low, skipping
+2026-02-22 02:08:39 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:08:42 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Shelton (subject)' is 'L. J. Shelton' (score=0.10) — too low, skipping
+2026-02-22 02:08:49 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Shelton science' is 'Spike Lee' (score=0.00) — too low, skipping
+2026-02-22 02:08:54 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Lonnie Shelton technology' is 'Bob Dylan' (score=0.00) — too low, skipping
+2026-02-22 02:08:55 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Lonnie Shelton'
+2026-02-22 02:08:59 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Vijay Sales' (1892 chars)
+2026-02-22 02:08:59 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Vijay Sales': 36 entities, 17 relations
+2026-02-22 02:11:30 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 02:11:30 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 02:11:30 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 02:11:31 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2446 nodes, 651 edges>
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771706497737
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 02:11:37 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 02:11:38 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 02:11:38 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 02:11:38 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 02:11:38 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 02:11:38 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 02:11:38 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 4720ms (LLM: ✅, Encoder: ❌)
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 5174ms
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2446 concepts, 651 facts>
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 02:11:42 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:11:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 02:11:43 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 02:11:43 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 02:11:43 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 02:11:43 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:12:38 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 02:12:38 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 02:12:38 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 02:12:38 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:12:42 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:12:42 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 02:12:42 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:12:42 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 02:12:42 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:12:42 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2446 nodes, 651 edges>
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771706563229
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 02:12:43 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 3191ms (LLM: ✅, Encoder: ❌)
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 3832ms
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2446 concepts, 651 facts>
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 02:12:46 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 02:12:47 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:16:28 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 02:16:28 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 02:16:28 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 02:16:28 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:16:35 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2446 nodes, 651 edges>
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771706796355
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 02:16:36 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 6592ms (LLM: ✅, Encoder: ❌)
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 7306ms
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2446 concepts, 651 facts>
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 02:16:43 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 02:16:43 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:19:04 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 02:19:04 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 02:19:04 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 02:19:04 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2446 nodes, 651 edges>
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771706953980
+2026-02-22 02:19:13 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 02:19:14 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 4102ms (LLM: ✅, Encoder: ❌)
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 4474ms
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2446 concepts, 651 facts>
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 02:19:18 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:19:18 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 02:20:10 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 02:20:10 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 02:20:10 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 02:20:10 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2446 nodes, 651 edges>
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771707016960
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 02:20:16 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 02:20:17 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 7307ms (LLM: ✅, Encoder: ❌)
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 7726ms
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2446 concepts, 651 facts>
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 02:20:24 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 02:20:25 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 02:20:25 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 02:20:25 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:20:31 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'SC Mirandela' is 'Rui Borges' (score=0.00) — too low, skipping
+2026-02-22 02:20:41 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Short Mountain (Virginia)' (388 chars)
+2026-02-22 02:20:41 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Short Mountain (Virginia)': 14 entities, 7 relations
+2026-02-22 02:20:47 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Sidney Hertzberg' (1877 chars)
+2026-02-22 02:20:47 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Sidney Hertzberg': 44 entities, 22 relations
+2026-02-22 02:20:55 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:20:56 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Diaphania praxialis' is 'Diaphania' (score=0.15) — too low, skipping
+2026-02-22 02:32:48 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 02:32:48 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 02:32:48 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 02:32:48 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2512 nodes, 678 edges>
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771707782699
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 02:33:02 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 02:33:03 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 12383ms (LLM: ✅, Encoder: ❌)
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 13139ms
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2512 concepts, 678 facts>
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 02:33:15 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:33:15 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 02:33:24 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Zest (brand)' → 'Zest (brand)' (score=1.00)
+2026-02-22 02:33:24 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Zest (brand)' (4435 chars)
+2026-02-22 02:33:26 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Zest (brand)': 65 entities, 17 relations
+2026-02-22 02:33:31 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Seoul Arts Center' is a disambiguation page — searching for real article on 'Seoul Arts Center'
+2026-02-22 02:33:38 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Seoul Arts Center' is 'Seoul Institute of the Arts' (score=0.20) — too low, skipping
+2026-02-22 02:33:45 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Seoul Arts Center (subject)' is 'Seoul National University of Science and Technology' (score=0.07) — too low, skipping
+2026-02-22 02:33:45 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 02:33:51 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Seoul Arts Center overview' is 'Sejong Center' (score=0.07) — too low, skipping
+2026-02-22 02:33:57 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to seoul arts center' is 'Seoul National University of Science and Technology' (score=0.06) — too low, skipping
+2026-02-22 02:34:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Seoul Arts Centers' is 'Seoul Arts Center' (score=0.20) — too low, skipping
+2026-02-22 02:34:08 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Seoul Arts Center (subject)' is 'Seoul National University of Science and Technology' (score=0.07) — too low, skipping
+2026-02-22 13:22:16 │ [32mINFO    [0m │ [1mcalibration    [0m │ Confidence Calibrator initialized
+2026-02-22 13:22:16 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer created
+2026-02-22 13:22:16 │ [32mINFO    [0m │ [1mpersistent_memory[0m │ Persistent memory: data\memory.db
+2026-02-22 13:22:17 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ NEXUS Engine v2.0 created
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Initializing All Systems...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [1/8] Knowledge Graph...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mgraph_db       [0m │ GraphDatabase initialized: data/knowledge_base/nexus_graph.db (0.5 MB)
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mknowledge_graph[0m │ KnowledgeGraph initialized: <GraphDatabase: 2587 nodes, 699 edges>
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [2/8] Memory System...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mmemory         [0m │ Memory system initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │   Persistent memory session: sess_1771746743403
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [3/8] NLP Pipeline...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mparser         [0m │ Query Parser initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mintent         [0m │ Intent Classifier initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1msemantic_intent[0m │ Semantic Query Enhancer initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1membeddings     [0m │ Embeddings initialized: dim=128, learned=0
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mgenerator      [0m │ Response Generator v3.0 initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [4/8] Reasoning Engine...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mlogic          [0m │ Logic Engine initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1minference      [0m │ Inference Engine initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1msolver         [0m │ Problem Solver initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mproof          [0m │ Proof Generator initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [5/8] Learning System...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia API connected
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Wikipedia Client initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mextractor      [0m │ Knowledge Extractor initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mindexer        [0m │ Knowledge Indexer initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mvalidator      [0m │ Knowledge Validator initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mtrainer        [0m │ Continuous Trainer components initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mpatterns       [0m │ Pattern Learner initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mfeedback       [0m │ Feedback Loop initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mscheduler      [0m │ Learning Scheduler initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [6/8] Cache System...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mengine         [0m │ [7/8] Breakthrough Layer...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mintegration    [0m │ Initializing Breakthrough Layer...
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mgrounded       [0m │ Grounded Generator initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mawareness      [0m │ Self-Awareness Engine initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mmultihop       [0m │ Multi-Hop Reasoner initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mself_test      [0m │ Self-Tester initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mhypothesis     [0m │ Hypothesis Engine initialized
+2026-02-22 13:22:23 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ Loading LLM: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mlocal_llm      [0m │ ✅ LLM loaded: tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (CPU, llama.cpp)
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mencoder        [0m │ Using built-in embeddings. Install sentence-transformers for better semantic understanding: pip install sentence-transformers
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mintegration    [0m │ Breakthrough Layer initialized in 6527ms (LLM: ✅, Encoder: ❌)
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │ [8/8] Restoring State...
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mpersistence    [0m │ No previous state found, starting fresh
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │ No previous state found
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │   NEXUS AI v2.0 — Ready in 6804ms
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │   Knowledge: <KnowledgeGraph: 2587 concepts, 699 facts>
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │   Breakthrough: <BreakthroughLayer: 0 enhanced, LLM=✅>
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │ ============================================================
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Continuous Wikipedia learning started
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mindexer        [0m │ Background indexing STARTED
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mtrainer        [0m │ 🧠 Continuous learning STARTED
+2026-02-22 13:22:30 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:22:30 │ [32mINFO    [0m │ [1mengine         [0m │ 🧠 Continuous learning ACTIVE
+2026-02-22 13:22:45 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Sericoda quadripunctata' is 'Sericoda' (score=0.15) — too low, skipping
+2026-02-22 13:22:53 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Tri Budi Utomo' (3045 chars)
+2026-02-22 13:22:53 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Tri Budi Utomo': 38 entities, 17 relations
+2026-02-22 13:23:00 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:23:05 │ [32mINFO    [0m │ [1mwikipedia      [0m │ Disambiguation resolver: 'Over My Shoulder (I Am Kloot song)' → 'Over My Shoulder (I Am Kloot song)' (score=1.00)
+2026-02-22 13:23:05 │ [32mINFO    [0m │ [1mwikipedia      [0m │ [LEARNING] Fetched: 'Over My Shoulder (I Am Kloot song)' (1601 chars)
+2026-02-22 13:23:06 │ [32mINFO    [0m │ [1mextractor      [0m │ [KNOWLEDGE] Extracted from 'Over My Shoulder (I Am Kloot song)': 37 entities, 12 relations
+2026-02-22 13:23:14 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Nikolai Tagantsev' is a disambiguation page — searching for real article on 'Nikolai Tagantsev'
+2026-02-22 13:23:21 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Tagantsev' is 'Nikolai Gumilev' (score=0.15) — too low, skipping
+2026-02-22 13:23:28 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Tagantsev (subject)' is 'Nikolai Gumilev' (score=0.10) — too low, skipping
+2026-02-22 13:23:30 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:23:40 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Tagantsev overview' is 'Outline of the Red Terror (Russia)' (score=0.00) — too low, skipping
+2026-02-22 13:23:48 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to nikolai tagantsev' is 'Syndicate–2' (score=0.00) — too low, skipping
+2026-02-22 13:23:57 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Tagantsevs' is 'Nikolai Tagantsev' (score=0.15) — too low, skipping
+2026-02-22 13:24:00 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:24:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Tagantsev (subject)' is 'Nikolai Gumilev' (score=0.10) — too low, skipping
+2026-02-22 13:24:10 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Nikolai Tagantsev science' is 'Nikolai Tagantsev' (score=0.20) — too low, skipping
+2026-02-22 13:24:22 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Nikolai Tagantsev'
+2026-02-22 13:24:28 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Rocar De Simon U412-DAF' is 'Rocar De Simon U412' (score=0.22) — too low, skipping
+2026-02-22 13:24:30 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:24:35 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Crazy Six' is a disambiguation page — searching for real article on 'Crazy Six'
+2026-02-22 13:24:39 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Six' is 'Crazy Horse (band)' (score=0.15) — too low, skipping
+2026-02-22 13:24:50 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Six (subject)' is 'Crazy Train' (score=0.10) — too low, skipping
+2026-02-22 13:24:56 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Six overview' is 'Crazy Drake' (score=0.10) — too low, skipping
+2026-02-22 13:25:00 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:25:03 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to crazy six' is 'Crazy Chicken' (score=0.07) — too low, skipping
+2026-02-22 13:25:11 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Sixs' is 'Crazy Six' (score=0.15) — too low, skipping
+2026-02-22 13:25:19 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Six (subject)' is 'Crazy Train' (score=0.10) — too low, skipping
+2026-02-22 13:25:24 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Six science' is 'Chimp Crazy' (score=0.10) — too low, skipping
+2026-02-22 13:25:30 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:25:31 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Crazy Six technology' is 'Crazy Train' (score=0.10) — too low, skipping
+2026-02-22 13:25:32 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Crazy Six'
+2026-02-22 13:25:37 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Leninist Komsomol of the Russian Federation' is 'Communist Party of the Russian Federation' (score=0.20) — too low, skipping
+2026-02-22 13:25:45 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Delaware, Lackawanna and Western Railroad' is 'Delaware, Lackawanna & Western Railroad Station' (score=0.24) — too low, skipping
+2026-02-22 13:25:55 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Isaac Chugg' is a disambiguation page — searching for real article on 'Isaac Chugg'
+2026-02-22 13:25:58 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chugg' is '2022 AFL draft' (score=0.00) — too low, skipping
+2026-02-22 13:26:00 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:26:04 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chugg (subject)' is 'List of characters in the Family Guy franchise' (score=0.00) — too low, skipping
+2026-02-22 13:26:11 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chugg overview' is '2022 AFL draft' (score=0.00) — too low, skipping
+2026-02-22 13:26:16 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'introduction to isaac chugg' is 'Women's Home Internationals' (score=0.00) — too low, skipping
+2026-02-22 13:26:22 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chuggs' is 'Isaac Chugg' (score=0.15) — too low, skipping
+2026-02-22 13:26:27 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chugg (subject)' is 'List of characters in the Family Guy franchise' (score=0.00) — too low, skipping
+2026-02-22 13:26:30 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:26:38 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chugg science' is 'List of characters in the Family Guy franchise' (score=0.00) — too low, skipping
+2026-02-22 13:26:44 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Isaac Chugg technology' is 'Stuart Stuart' (score=0.00) — too low, skipping
+2026-02-22 13:26:52 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Could not find non-disambiguation article for 'Isaac Chugg'
+2026-02-22 13:27:00 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:27:12 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'MTV Live (TV channel)' is 'MTV Live (international TV channel)' (score=0.22) — too low, skipping
+2026-02-22 13:27:30 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:27:47 │ [32mINFO    [0m │ [1mwikipedia      [0m │ 'Monson, Massachusetts' is a disambiguation page — searching for real article on 'Monson, Massachusetts'
+2026-02-22 13:28:00 │ [33mWARNING [0m │ [1mtrainer        [0m │ Resources low, throttling learning
+2026-02-22 13:28:08 │ [33mWARNING [0m │ [1mwikipedia      [0m │ Disambiguation resolver: best match for 'Monson, Massachusetts' is 'Monson Center, Massachusetts' (score=0.15) — too low, skipping

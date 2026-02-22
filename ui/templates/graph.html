@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS — Graph Explorer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/nexus.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    <style>
+        body { overflow: hidden; background: #000; }
+        #graph-container { width: 100vw; height: 100vh; position: relative; }
+        svg { width: 100%; height: 100%; }
+
+        .node circle {
+            stroke-width: 1px;
+            cursor: pointer;
+            transition: r 0.15s;
+        }
+        .node circle:hover { stroke-width: 2px; }
+        .node text {
+            font-size: 10px;
+            fill: #909090;
+            pointer-events: none;
+            text-anchor: middle;
+            font-family: 'DM Mono', monospace;
+            letter-spacing: 0.02em;
+        }
+
+        .link { stroke: #1c1c1c; stroke-opacity: 0.9; }
+        .link-label { font-size: 8px; fill: #333; pointer-events: none; font-family: 'DM Mono', monospace; }
+
+        /* Node types — monochromatic with accent */
+        .node-concept    circle { fill: #222; stroke: #444; }
+        .node-person     circle { fill: #1a1a2e; stroke: #5a5a8a; }
+        .node-place      circle { fill: #0d1f16; stroke: #3d8a5a; }
+        .node-organization circle { fill: #1f1a0a; stroke: #8a7a3d; }
+        .node-event      circle { fill: #1f0a0a; stroke: #8a3d3d; }
+        .node-number     circle { fill: #111; stroke: #444; }
+        .node-center     circle { fill: #f2f2f2; stroke: #f2f2f2; }
+        .node-center text { fill: #000; font-weight: 600; }
+
+        /* Panel */
+        #panel {
+            position: fixed;
+            top: 0; left: 0;
+            width: 260px;
+            height: 100vh;
+            background: rgba(10,10,10,0.97);
+            border-right: 1px solid #1c1c1c;
+            padding: 0;
+            z-index: 100;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .panel-header {
+            height: 50px;
+            padding: 0 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #1c1c1c;
+            flex-shrink: 0;
+        }
+
+        .panel-title {
+            font-family: 'Syne', sans-serif;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            color: #f2f2f2;
+            text-transform: uppercase;
+        }
+
+        .panel-body { padding: 16px; flex: 1; display: flex; flex-direction: column; gap: 14px; }
+
+        .graph-search {
+            display: flex;
+            gap: 0;
+        }
+
+        .graph-search input {
+            flex: 1;
+            padding: 8px 12px;
+            background: #111;
+            border: 1px solid #282828;
+            border-right: none;
+            color: #f2f2f2;
+            font-size: 11px;
+            font-family: 'DM Mono', monospace;
+            outline: none;
+            letter-spacing: 0.02em;
+        }
+
+        .graph-search input:focus { border-color: #444; }
+        .graph-search input::placeholder { color: #333; }
+
+        .graph-search button {
+            padding: 8px 14px;
+            background: #f2f2f2;
+            color: #000;
+            border: 1px solid #f2f2f2;
+            cursor: pointer;
+            font-size: 10px;
+            font-family: 'DM Mono', monospace;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transition: background 0.15s;
+        }
+
+        .graph-search button:hover { background: #c0c0c0; }
+
+        .stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1px;
+            background: #1c1c1c;
+            border: 1px solid #1c1c1c;
+        }
+
+        .g-stat {
+            background: #0a0a0a;
+            padding: 12px 14px;
+            text-align: center;
+        }
+
+        .g-stat .val {
+            font-size: 20px;
+            font-weight: 500;
+            color: #f2f2f2;
+            font-family: 'DM Mono', monospace;
+            line-height: 1;
+            letter-spacing: -0.01em;
+        }
+
+        .g-stat .lbl {
+            font-size: 9px;
+            color: #444;
+            margin-top: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-family: 'DM Mono', monospace;
+        }
+
+        .info-box {
+            background: #0a0a0a;
+            border: 1px solid #1c1c1c;
+            padding: 14px;
+            flex-shrink: 0;
+        }
+
+        .info-title {
+            font-family: 'Syne', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            color: #f2f2f2;
+            margin-bottom: 8px;
+            letter-spacing: 0.03em;
+        }
+
+        .info-body { font-size: 11px; color: #555; line-height: 1.5; margin-bottom: 8px; }
+
+        .info-fact {
+            font-size: 10px;
+            color: #707070;
+            margin: 3px 0;
+            font-family: 'DM Mono', monospace;
+            letter-spacing: 0.02em;
+        }
+
+        .info-fact .rel { color: #383838; }
+
+        .conf-track {
+            height: 2px;
+            background: #1c1c1c;
+            margin-top: 10px;
+        }
+
+        .conf-fill { height: 100%; background: #f2f2f2; }
+
+        .legend { display: flex; flex-direction: column; gap: 5px; }
+
+        .legend-label {
+            font-size: 9px;
+            color: #333;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-family: 'DM Mono', monospace;
+            margin-bottom: 4px;
+        }
+
+        .legend-row { display: flex; align-items: center; gap: 8px; font-size: 10px; color: #555; font-family: 'DM Mono', monospace; }
+        .legend-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+        #back-btn {
+            position: fixed;
+            top: 12px; right: 16px;
+            background: rgba(10,10,10,0.95);
+            border: 1px solid #282828;
+            color: #909090;
+            padding: 7px 14px;
+            cursor: pointer;
+            font-size: 10px;
+            font-family: 'DM Mono', monospace;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            z-index: 200;
+            text-decoration: none;
+            transition: color 0.15s, border-color 0.15s;
+        }
+
+        #back-btn:hover { color: #f2f2f2; border-color: #555; text-decoration: none; }
+
+        #loading {
+            position: fixed; top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(10,10,10,0.97);
+            padding: 24px 36px;
+            border: 1px solid #1c1c1c;
+            font-size: 11px;
+            color: #555;
+            font-family: 'DM Mono', monospace;
+            letter-spacing: 0.06em;
+            z-index: 300;
+            display: none;
+            text-align: center;
+        }
+
+        .spinner {
+            width: 20px; height: 20px;
+            border: 1px solid #282828;
+            border-top-color: #f2f2f2;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+            margin: 0 auto 12px;
+        }
+
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        #tooltip {
+            position: fixed;
+            pointer-events: none;
+            background: rgba(10,10,10,0.97);
+            border: 1px solid #282828;
+            padding: 8px 12px;
+            font-size: 10px;
+            font-family: 'DM Mono', monospace;
+            color: #909090;
+            z-index: 400;
+            display: none;
+            letter-spacing: 0.04em;
+        }
+    </style>
+</head>
+<body>
+
+<a href="/" id="back-btn">&#8592; Chat</a>
+
+<div id="panel">
+    <div class="panel-header">
+        <span class="panel-title">Graph</span>
+        <span style="font-size:9px;color:#333;font-family:'DM Mono',monospace;letter-spacing:.08em">Knowledge Explorer</span>
+    </div>
+    <div class="panel-body">
+        <div class="graph-search">
+            <input type="text" id="searchInput" placeholder="Enter concept..." />
+            <button onclick="exploreConceptFromInput()">Go</button>
+        </div>
+
+        <div class="stats-row">
+            <div class="g-stat">
+                <div class="val" id="statNodes">—</div>
+                <div class="lbl">Concepts</div>
+            </div>
+            <div class="g-stat">
+                <div class="val" id="statEdges">—</div>
+                <div class="lbl">Relations</div>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <div class="info-title" id="infoTitle">Select a node</div>
+            <div class="info-body" id="infoBody">Click any node in the graph to inspect it. Double-click to explore.</div>
+            <div id="infoFacts"></div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-label">Node Types</div>
+            <div class="legend-row"><div class="legend-dot" style="background:#444"></div>Concept</div>
+            <div class="legend-row"><div class="legend-dot" style="background:#5a5a8a"></div>Person</div>
+            <div class="legend-row"><div class="legend-dot" style="background:#3d8a5a"></div>Place</div>
+            <div class="legend-row"><div class="legend-dot" style="background:#8a7a3d"></div>Organization</div>
+            <div class="legend-row"><div class="legend-dot" style="background:#8a3d3d"></div>Event</div>
+            <div class="legend-row"><div class="legend-dot" style="background:#f2f2f2"></div>Center</div>
+        </div>
+    </div>
+</div>
+
+<div id="graph-container">
+    <svg id="graph-svg"></svg>
+</div>
+
+<div id="loading"><div class="spinner"></div>Loading graph...</div>
+<div id="tooltip"></div>
+
+<script>
+const svg = d3.select('#graph-svg');
+const width = window.innerWidth;
+const height = window.innerHeight;
+let simulation, linkGroup, nodeGroup, labelGroup;
+let currentConcept = '';
+
+const zoom = d3.zoom().scaleExtent([0.1, 4]).on('zoom', (event) => { g.attr('transform', event.transform); });
+svg.call(zoom);
+const g = svg.append('g');
+
+function showLoading(v) { document.getElementById('loading').style.display = v ? 'flex' : 'none'; }
+
+async function exploreConcept(concept) {
+    if (!concept) return;
+    currentConcept = concept;
+    document.getElementById('searchInput').value = concept;
+    showLoading(true);
+    try {
+        const resp = await fetch(`/api/graph/explore?concept=${encodeURIComponent(concept)}&depth=2&limit=60`);
+        const data = await resp.json();
+        document.getElementById('statNodes').textContent = data.total_nodes || 0;
+        document.getElementById('statEdges').textContent = data.total_edges || 0;
+        renderGraph(data.nodes || [], data.edges || [], concept);
+    } catch(e) { console.error(e); }
+    finally { showLoading(false); }
+}
+
+function exploreConceptFromInput() {
+    const val = document.getElementById('searchInput').value.trim();
+    if (val) exploreConcept(val);
+}
+
+document.getElementById('searchInput').addEventListener('keydown', e => { if(e.key==='Enter') exploreConceptFromInput(); });
+
+function renderGraph(nodes, edges, centerLabel) {
+    g.selectAll('*').remove();
+    if (!nodes.length) {
+        document.getElementById('infoTitle').textContent = 'Not found';
+        document.getElementById('infoBody').textContent = `No knowledge found for "${centerLabel}". Ask NEXUS about it in Chat first.`;
+        return;
+    }
+
+    nodes.forEach(n => { n.isCenter = n.id === centerLabel; });
+
+    simulation = d3.forceSimulation(nodes)
+        .force('link', d3.forceLink(edges).id(d => d.id).distance(110).strength(0.4))
+        .force('charge', d3.forceManyBody().strength(-280))
+        .force('center', d3.forceCenter((width - 260) / 2 + 260, height / 2))
+        .force('collision', d3.forceCollide(38));
+
+    linkGroup = g.append('g').selectAll('line').data(edges).join('line')
+        .attr('class', 'link')
+        .attr('stroke-width', d => Math.max(0.5, d.confidence * 1.5));
+
+    labelGroup = g.append('g').selectAll('text').data(edges).join('text')
+        .attr('class', 'link-label').text(d => d.label);
+
+    nodeGroup = g.append('g').selectAll('g').data(nodes).join('g')
+        .attr('class', d => `node node-${d.isCenter ? 'center' : d.type}`)
+        .call(d3.drag()
+            .on('start', (e, d) => { if(!e.active) simulation.alphaTarget(0.3).restart(); d.fx=d.x; d.fy=d.y; })
+            .on('drag',  (e, d) => { d.fx=e.x; d.fy=e.y; })
+            .on('end',   (e, d) => { if(!e.active) simulation.alphaTarget(0); d.fx=null; d.fy=null; })
+        )
+        .on('click', (event, d) => showNodeInfo(d))
+        .on('mouseover', (event, d) => {
+            const tip = document.getElementById('tooltip');
+            tip.style.display = 'block';
+            tip.style.left = (event.clientX + 14) + 'px';
+            tip.style.top = (event.clientY - 28) + 'px';
+            tip.textContent = `${d.id} · ${d.type}`;
+        })
+        .on('mouseout', () => { document.getElementById('tooltip').style.display = 'none'; })
+        .on('dblclick', (event, d) => exploreConcept(d.id));
+
+    nodeGroup.append('circle')
+        .attr('r', d => d.isCenter ? 18 : Math.max(6, 12 - d.depth * 2))
+        .attr('opacity', d => d.isCenter ? 1 : Math.max(0.5, d.confidence));
+
+    nodeGroup.append('text')
+        .attr('dy', d => d.isCenter ? 28 : 20)
+        .text(d => d.label.length > 18 ? d.label.substring(0, 16) + '…' : d.label);
+
+    simulation.on('tick', () => {
+        linkGroup.attr('x1', d=>d.source.x).attr('y1', d=>d.source.y).attr('x2', d=>d.target.x).attr('y2', d=>d.target.y);
+        labelGroup.attr('x', d=>(d.source.x+d.target.x)/2).attr('y', d=>(d.source.y+d.target.y)/2);
+        nodeGroup.attr('transform', d=>`translate(${d.x},${d.y})`);
+    });
+
+    const centerNode = nodes.find(n => n.isCenter);
+    if (centerNode) showNodeInfo(centerNode);
+}
+
+function showNodeInfo(d) {
+    document.getElementById('infoTitle').textContent = d.id;
+    document.getElementById('infoBody').textContent = `${d.type} · Confidence: ${Math.round(d.confidence*100)}%`;
+    const pct = Math.round(d.confidence*100);
+    document.getElementById('infoFacts').innerHTML = `
+        <div class="conf-track"><div class="conf-fill" style="width:${pct}%"></div></div>
+        <p class="info-fact" style="margin-top:8px;color:#333">Double-click to explore</p>`;
+
+    fetch(`/api/knowledge/${encodeURIComponent(d.id)}`).then(r=>r.json()).then(data => {
+        if (data.found && data.facts_about) {
+            const facts = data.facts_about.slice(0,5);
+            document.getElementById('infoFacts').innerHTML =
+                facts.map(f => `<div class="info-fact">· ${d.id} <span class="rel">${f.relation.replace(/_/g,' ')}</span> ${f.target||f.object||''}</div>`).join('') +
+                `<div class="conf-track" style="margin-top:8px"><div class="conf-fill" style="width:${pct}%"></div></div>
+                <p class="info-fact" style="margin-top:5px;color:#333">${data.related_count||0} total facts</p>`;
+        }
+    }).catch(()=>{});
+}
+
+async function init() {
+    try {
+        const resp = await fetch('/api/graph/top-concepts?limit=1');
+        const concepts = await resp.json();
+        if (concepts.length > 0) exploreConcept(concepts[0].label);
+    } catch(e){}
+}
+
+const params = new URLSearchParams(window.location.search);
+const initConcept = params.get('concept');
+if (initConcept) exploreConcept(initConcept);
+else init();
+</script>
+</body>
+</html>

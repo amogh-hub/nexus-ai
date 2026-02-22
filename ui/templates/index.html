@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/nexus.css') }}">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' fill='%23000'/><text y='18' x='4' font-size='16' fill='%23f2f2f2' font-family='monospace' font-weight='bold'>N</text></svg>">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="6" cy="6" r="2" fill="currentColor"/>
+                        <circle cx="2" cy="2" r="1" fill="currentColor" opacity=".6"/>
+                        <circle cx="10" cy="2" r="1" fill="currentColor" opacity=".6"/>
+                        <circle cx="2" cy="10" r="1" fill="currentColor" opacity=".6"/>
+                        <circle cx="10" cy="10" r="1" fill="currentColor" opacity=".6"/>
+                        <line x1="4" y1="4" x2="2" y2="2" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                        <line x1="8" y1="4" x2="10" y2="2" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                        <line x1="4" y1="8" x2="2" y2="10" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                        <line x1="8" y1="8" x2="10" y2="10" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Nexus</span>
+            </div>
+            <span class="version-badge">v2.0</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="/" class="nav-item active" data-page="chat">
+                <span class="nav-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                </span>
+                <span>Chat</span>
+            </a>
+            <a href="/knowledge" class="nav-item" data-page="knowledge">
+                <span class="nav-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>
+                        <path d="m4.93 4.93 2.12 2.12M16.95 16.95l2.12 2.12M19.07 4.93l-2.12 2.12M7.05 16.95l-2.12 2.12"/>
+                    </svg>
+                </span>
+                <span>Knowledge</span>
+            </a>
+            <a href="/graph" class="nav-item" data-page="graph">
+                <span class="nav-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="18" cy="5" r="3"/>
+                        <circle cx="6" cy="12" r="3"/>
+                        <circle cx="18" cy="19" r="3"/>
+                        <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/>
+                    </svg>
+                </span>
+                <span>Graph</span>
+            </a>
+            <a href="/learning" class="nav-item" data-page="learning">
+                <span class="nav-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                    </svg>
+                </span>
+                <span>Learning</span>
+            </a>
+            <a href="#" class="nav-item" id="btnMemory" data-page="memory">
+                <span class="nav-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                    </svg>
+                </span>
+                <span>Memory</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-stats" id="sidebarStats">
+            <div class="stat-item">
+                <span class="stat-label">Concepts</span>
+                <span class="stat-value" id="statConcepts">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Facts</span>
+                <span class="stat-value" id="statFacts">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Learning</span>
+                <span id="statLearning" class="stat-value">—</span>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <span class="footer-label">Local &amp; Private</span>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- TOPBAR -->
+        <header class="top-bar">
+            <button class="menu-toggle" id="menuToggle">&#9776;</button>
+            <div class="top-bar-title">
+                <h1>Chat</h1>
+                <span class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Ready</span>
+                </span>
+            </div>
+            <div class="top-bar-actions">
+                <button class="btn-icon" id="btnNewChat" title="New conversation">New</button>
+                <button class="btn-icon" id="btnStats" title="View stats">Stats</button>
+            </div>
+        </header>
+
+        <!-- CHAT -->
+        <div class="chat-container" id="chatContainer">
+            <div class="chat-messages" id="chatMessages">
+                <!-- Welcome -->
+                <div class="message nexus-message welcome-message">
+                    <div class="message-avatar">NX</div>
+                    <div class="message-content">
+                        <div class="message-header">
+                            <span class="message-sender">Nexus AI</span>
+                            <span class="message-time" id="welcomeTime"></span>
+                        </div>
+                        <div class="message-body">
+                            <p>Self-learning knowledge engine. I reason over structured knowledge and learn continuously from Wikipedia. I never fabricate answers.</p>
+                            <div class="quick-actions">
+                                <button class="quick-btn" onclick="askQuestion('What can you do?')">Capabilities</button>
+                                <button class="quick-btn" onclick="askQuestion('Show stats')">System stats</button>
+                                <button class="quick-btn" onclick="askQuestion('What is quantum physics?')">Quantum physics</button>
+                                <button class="quick-btn" onclick="askQuestion('Who invented the telephone?')">Telephone inventor</button>
+                                <button class="quick-btn" onclick="askQuestion('Compare DNA and RNA')">DNA vs RNA</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- INPUT -->
+        <div class="input-area">
+            <div class="input-wrapper">
+                <textarea id="queryInput" placeholder="Ask anything — Enter to send, Shift+Enter for new line" rows="1"></textarea>
+                <button class="send-btn" id="sendBtn" title="Send">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="input-hints">
+                <span class="hint-text">What is / Compare / How are X and Y related</span>
+                <div class="confidence-legend">
+                    <div class="legend-item"><div class="legend-dot high"></div>High</div>
+                    <div class="legend-item"><div class="legend-dot medium"></div>Med</div>
+                    <div class="legend-item"><div class="legend-dot low"></div>Low</div>
+                    <span class="input-meta" id="responseTime">—</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/nexus.js') }}"></script>
+</body>
+</html>

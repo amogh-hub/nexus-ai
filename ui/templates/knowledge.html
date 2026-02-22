@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS AI — Knowledge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/nexus.css') }}">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' fill='%23000'/><text y='18' x='4' font-size='16' fill='%23f2f2f2' font-family='monospace' font-weight='bold'>N</text></svg>">
+</head>
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="6" cy="6" r="2" fill="currentColor"/>
+                        <circle cx="2" cy="2" r="1" fill="currentColor" opacity=".6"/>
+                        <circle cx="10" cy="2" r="1" fill="currentColor" opacity=".6"/>
+                        <circle cx="2" cy="10" r="1" fill="currentColor" opacity=".6"/>
+                        <circle cx="10" cy="10" r="1" fill="currentColor" opacity=".6"/>
+                        <line x1="4" y1="4" x2="2" y2="2" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                        <line x1="8" y1="4" x2="10" y2="2" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                        <line x1="4" y1="8" x2="2" y2="10" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                        <line x1="8" y1="8" x2="10" y2="10" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Nexus</span>
+            </div>
+            <span class="version-badge">v2.0</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="/" class="nav-item">
+                <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                <span>Chat</span>
+            </a>
+            <a href="/knowledge" class="nav-item active">
+                <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><path d="m4.93 4.93 2.12 2.12M16.95 16.95l2.12 2.12M19.07 4.93l-2.12 2.12M7.05 16.95l-2.12 2.12"/></svg></span>
+                <span>Knowledge</span>
+            </a>
+            <a href="/graph" class="nav-item">
+                <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg></span>
+                <span>Graph</span>
+            </a>
+            <a href="/learning" class="nav-item">
+                <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+                <span>Learning</span>
+            </a>
+        </nav>
+        <div class="sidebar-stats">
+            <div class="stat-item"><span class="stat-label">Concepts</span><span class="stat-value" id="statConcepts">—</span></div>
+            <div class="stat-item"><span class="stat-label">Facts</span><span class="stat-value" id="statFacts">—</span></div>
+            <div class="stat-item"><span class="stat-label">Learning</span><span id="statLearning" class="stat-value">—</span></div>
+        </div>
+        <div class="sidebar-footer">
+            <span class="footer-label">Local &amp; Private</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-bar">
+            <button class="menu-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">&#9776;</button>
+            <div class="top-bar-title"><h1>Knowledge</h1></div>
+        </header>
+
+        <div class="knowledge-container">
+            <div class="search-bar">
+                <input class="search-input" id="searchInput" type="text" placeholder="Search concepts — Greece, DNA, quantum..." />
+                <button class="search-btn" onclick="searchKnowledge()">Search</button>
+            </div>
+            <div id="searchResults">
+                <div class="empty-state">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                    </div>
+                    <p>Search the knowledge graph to explore concepts and facts.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        async function loadStats() {
+            try {
+                const r = await fetch('/api/stats');
+                const d = await r.json();
+                const g = d.graph || {};
+                document.getElementById('statConcepts').textContent = (g.total_nodes||0).toLocaleString();
+                document.getElementById('statFacts').textContent = (g.total_edges||0).toLocaleString();
+                const learnEl = document.getElementById('statLearning');
+                learnEl.className = 'stat-value active-indicator';
+                learnEl.textContent = 'Active';
+            } catch(e){}
+        }
+
+        async function searchKnowledge() {
+            const q = document.getElementById('searchInput').value.trim();
+            if (!q) return;
+            const res = document.getElementById('searchResults');
+            res.innerHTML = '<p style="color:var(--t2);font-size:11px;letter-spacing:.04em;padding:16px 0">Searching...</p>';
+            try {
+                const r = await fetch(`/api/search?q=${encodeURIComponent(q)}&limit=20`);
+                const d = await r.json();
+                const results = d.results || [];
+                if (!results.length) {
+                    res.innerHTML = `<div class="empty-state">
+                        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+                        <p>No concepts found for <strong style="color:var(--t1)">${escapeHtml(q)}</strong>. Ask in <a href="/">Chat</a> to learn about it.</p>
+                    </div>`;
+                    return;
+                }
+                res.innerHTML = results.map(item => `
+                    <div class="concept-card" onclick="viewConcept('${escapeAttr(item.label)}')">
+                        <div style="display:flex;align-items:center;gap:0;margin-bottom:6px">
+                            <span class="concept-title">${escapeHtml(item.label)}</span>
+                            <span class="concept-type">${escapeHtml(item.type||'concept')}</span>
+                        </div>
+                        <div class="concept-meta">Confidence: ${Math.round((item.confidence||0)*100)}%${item.access_count ? ` &nbsp;·&nbsp; Accessed ${item.access_count}×` : ''}</div>
+                    </div>`).join('');
+            } catch(e) { res.innerHTML = '<p style="color:var(--err);font-size:11px;padding:16px 0">Search failed.</p>'; }
+        }
+
+        async function viewConcept(label) {
+            try {
+                const r = await fetch(`/api/knowledge/${encodeURIComponent(label)}`);
+                const k = await r.json();
+                if (!k.found) { alert(`No details for "${label}"`); return; }
+                const facts = (k.facts_about||[]).slice(0,10).map(f =>
+                    `<span class="fact-pill">${escapeHtml(f.relation.replace(/_/g,' '))} &rarr; ${escapeHtml(f.target||f.object||'')}</span>`).join('');
+                const cats = (k.categories||[]).slice(0,6).map(c=>`<span class="fact-pill">${escapeHtml(c)}</span>`).join('');
+                const overlay = document.createElement('div');
+                overlay.className = 'modal-overlay';
+                overlay.onclick = e => { if(e.target===overlay) overlay.remove(); };
+                overlay.innerHTML = `<div class="modal">
+                    <div class="modal-header">
+                        <span class="modal-title">${escapeHtml(k.concept)}</span>
+                        <button class="modal-close" onclick="this.closest('.modal-overlay').remove()">&#215;</button>
+                    </div>
+                    <div class="modal-body">
+                        ${k.definition ? `<p style="margin-bottom:14px;color:var(--t1);font-size:13px;line-height:1.7">${escapeHtml(k.definition)}</p>` : ''}
+                        ${cats ? `<div style="margin-bottom:14px"><div class="section-label">Categories</div>${cats}</div>` : ''}
+                        ${facts ? `<div style="margin-bottom:14px"><div class="section-label">Facts</div>${facts}</div>` : ''}
+                        <p style="font-size:10px;color:var(--t2);letter-spacing:.04em">Confidence: ${Math.round((k.confidence||0)*100)}% &nbsp;·&nbsp; ${k.related_count||0} facts${k.primary_source ? ` &nbsp;·&nbsp; Source: ${escapeHtml(k.primary_source)}` : ''}</p>
+                    </div>
+                </div>`;
+                document.body.appendChild(overlay);
+            } catch(e) { alert('Could not load details.'); }
+        }
+
+        function escapeHtml(t) { return String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+        function escapeAttr(t) { return String(t||'').replace(/'/g,"\\'").replace(/"/g,'&quot;'); }
+
+        document.getElementById('searchInput').addEventListener('keydown', e => { if(e.key==='Enter') searchKnowledge(); });
+        loadStats();
+        setInterval(loadStats, 8000);
+    </script>
+</body>
+</html>
